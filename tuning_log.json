@@ -1,0 +1,398 @@
+{
+    "timestamp": "2026-12-24T06:51:31.345543+00:00",
+    "algorithm": "GradientBoostingClassifier",
+    "search_method": "GridSearchCV",
+    "scoring_metric": "f1",
+    "cv_folds": 5,
+    "total_experiments": 27,
+    "parameter_grid": {
+        "classifier__n_estimators": [
+            50,
+            100,
+            150
+        ],
+        "classifier__learning_rate": [
+            0.01,
+            0.05,
+            0.1
+        ],
+        "classifier__max_depth": [
+            2,
+            3,
+            4
+        ]
+    },
+    "best_parameters": {
+        "classifier__learning_rate": 0.1,
+        "classifier__max_depth": 2,
+        "classifier__n_estimators": 150
+    },
+    "best_cv_f1": 0.92401626257811,
+    "default_cv_f1": 0.9201825173634616,
+    "default_validation_metrics": {
+        "accuracy": 0.906,
+        "precision": 0.9092741935483871,
+        "recall": 0.902,
+        "f1_score": 0.9056224899598394
+    },
+    "tuned_validation_metrics": {
+        "accuracy": 0.913,
+        "precision": 0.9138276553106213,
+        "recall": 0.912,
+        "f1_score": 0.9129129129129129
+    },
+    "validation_f1_change": 0.007290422953073472,
+    "experiments": [
+        {
+            "experiment_id": 1,
+            "parameters": {
+                "classifier__learning_rate": 0.01,
+                "classifier__max_depth": 2,
+                "classifier__n_estimators": 50
+            },
+            "mean_train_f1": 0.8055720056311477,
+            "mean_cv_f1": 0.798663018354181,
+            "std_cv_f1": 0.002146041097769542,
+            "rank": 27,
+            "mean_fit_time_seconds": 0.5245320320129394
+        },
+        {
+            "experiment_id": 2,
+            "parameters": {
+                "classifier__learning_rate": 0.01,
+                "classifier__max_depth": 2,
+                "classifier__n_estimators": 100
+            },
+            "mean_train_f1": 0.8300868004227928,
+            "mean_cv_f1": 0.8207136393765488,
+            "std_cv_f1": 0.006252041810196966,
+            "rank": 26,
+            "mean_fit_time_seconds": 0.8703136444091797
+        },
+        {
+            "experiment_id": 3,
+            "parameters": {
+                "classifier__learning_rate": 0.01,
+                "classifier__max_depth": 2,
+                "classifier__n_estimators": 150
+            },
+            "mean_train_f1": 0.8475293386706095,
+            "mean_cv_f1": 0.8362988096555977,
+            "std_cv_f1": 0.00510354781483933,
+            "rank": 25,
+            "mean_fit_time_seconds": 1.2060991764068603
+        },
+        {
+            "experiment_id": 4,
+            "parameters": {
+                "classifier__learning_rate": 0.01,
+                "classifier__max_depth": 3,
+                "classifier__n_estimators": 50
+            },
+            "mean_train_f1": 0.8631557317583713,
+            "mean_cv_f1": 0.843950554151699,
+            "std_cv_f1": 0.01199485370147191,
+            "rank": 24,
+            "mean_fit_time_seconds": 0.5492823123931885
+        },
+        {
+            "experiment_id": 5,
+            "parameters": {
+                "classifier__learning_rate": 0.01,
+                "classifier__max_depth": 3,
+                "classifier__n_estimators": 100
+            },
+            "mean_train_f1": 0.884086823883705,
+            "mean_cv_f1": 0.865350319762672,
+            "std_cv_f1": 0.01086843900107904,
+            "rank": 23,
+            "mean_fit_time_seconds": 1.0541523456573487
+        },
+        {
+            "experiment_id": 6,
+            "parameters": {
+                "classifier__learning_rate": 0.01,
+                "classifier__max_depth": 3,
+                "classifier__n_estimators": 150
+            },
+            "mean_train_f1": 0.898521907497041,
+            "mean_cv_f1": 0.8778624279814808,
+            "std_cv_f1": 0.007738245362879051,
+            "rank": 22,
+            "mean_fit_time_seconds": 1.503994083404541
+        },
+        {
+            "experiment_id": 7,
+            "parameters": {
+                "classifier__learning_rate": 0.01,
+                "classifier__max_depth": 4,
+                "classifier__n_estimators": 50
+            },
+            "mean_train_f1": 0.9038774391013995,
+            "mean_cv_f1": 0.8812234136901187,
+            "std_cv_f1": 0.014043444189135907,
+            "rank": 20,
+            "mean_fit_time_seconds": 0.6620043754577637
+        },
+        {
+            "experiment_id": 8,
+            "parameters": {
+                "classifier__learning_rate": 0.01,
+                "classifier__max_depth": 4,
+                "classifier__n_estimators": 100
+            },
+            "mean_train_f1": 0.9181803300541196,
+            "mean_cv_f1": 0.891417470001981,
+            "std_cv_f1": 0.012427108244989988,
+            "rank": 19,
+            "mean_fit_time_seconds": 1.2838719844818116
+        },
+        {
+            "experiment_id": 9,
+            "parameters": {
+                "classifier__learning_rate": 0.01,
+                "classifier__max_depth": 4,
+                "classifier__n_estimators": 150
+            },
+            "mean_train_f1": 0.9267140112164043,
+            "mean_cv_f1": 0.8996011085339928,
+            "std_cv_f1": 0.010048590216653434,
+            "rank": 17,
+            "mean_fit_time_seconds": 1.8374237060546874
+        },
+        {
+            "experiment_id": 10,
+            "parameters": {
+                "classifier__learning_rate": 0.05,
+                "classifier__max_depth": 2,
+                "classifier__n_estimators": 50
+            },
+            "mean_train_f1": 0.8869031525246143,
+            "mean_cv_f1": 0.8802098016030433,
+            "std_cv_f1": 0.008123733229817746,
+            "rank": 21,
+            "mean_fit_time_seconds": 0.35825529098510744
+        },
+        {
+            "experiment_id": 11,
+            "parameters": {
+                "classifier__learning_rate": 0.05,
+                "classifier__max_depth": 2,
+                "classifier__n_estimators": 100
+            },
+            "mean_train_f1": 0.9161551475854861,
+            "mean_cv_f1": 0.9039101844771575,
+            "std_cv_f1": 0.007248644012371309,
+            "rank": 15,
+            "mean_fit_time_seconds": 0.679542350769043
+        },
+        {
+            "experiment_id": 12,
+            "parameters": {
+                "classifier__learning_rate": 0.05,
+                "classifier__max_depth": 2,
+                "classifier__n_estimators": 150
+            },
+            "mean_train_f1": 0.9311267783930937,
+            "mean_cv_f1": 0.9150059884183463,
+            "std_cv_f1": 0.008974136825966992,
+            "rank": 12,
+            "mean_fit_time_seconds": 1.0600325107574462
+        },
+        {
+            "experiment_id": 13,
+            "parameters": {
+                "classifier__learning_rate": 0.05,
+                "classifier__max_depth": 3,
+                "classifier__n_estimators": 50
+            },
+            "mean_train_f1": 0.9190916856936144,
+            "mean_cv_f1": 0.899288899601558,
+            "std_cv_f1": 0.01042334614223295,
+            "rank": 18,
+            "mean_fit_time_seconds": 0.481266450881958
+        },
+        {
+            "experiment_id": 14,
+            "parameters": {
+                "classifier__learning_rate": 0.05,
+                "classifier__max_depth": 3,
+                "classifier__n_estimators": 100
+            },
+            "mean_train_f1": 0.942550214170781,
+            "mean_cv_f1": 0.9174123461256458,
+            "std_cv_f1": 0.009659153465954218,
+            "rank": 10,
+            "mean_fit_time_seconds": 0.9137417316436768
+        },
+        {
+            "experiment_id": 15,
+            "parameters": {
+                "classifier__learning_rate": 0.05,
+                "classifier__max_depth": 3,
+                "classifier__n_estimators": 150
+            },
+            "mean_train_f1": 0.9514015400939438,
+            "mean_cv_f1": 0.9213106801964894,
+            "std_cv_f1": 0.006720100362421643,
+            "rank": 6,
+            "mean_fit_time_seconds": 1.2976256370544434
+        },
+        {
+            "experiment_id": 16,
+            "parameters": {
+                "classifier__learning_rate": 0.05,
+                "classifier__max_depth": 4,
+                "classifier__n_estimators": 50
+            },
+            "mean_train_f1": 0.9401479364634862,
+            "mean_cv_f1": 0.9094324184681145,
+            "std_cv_f1": 0.008748515688000742,
+            "rank": 14,
+            "mean_fit_time_seconds": 0.6039129257202148
+        },
+        {
+            "experiment_id": 17,
+            "parameters": {
+                "classifier__learning_rate": 0.05,
+                "classifier__max_depth": 4,
+                "classifier__n_estimators": 100
+            },
+            "mean_train_f1": 0.9595364514374245,
+            "mean_cv_f1": 0.917409600644201,
+            "std_cv_f1": 0.0053469271846125046,
+            "rank": 11,
+            "mean_fit_time_seconds": 1.112744140625
+        },
+        {
+            "experiment_id": 18,
+            "parameters": {
+                "classifier__learning_rate": 0.05,
+                "classifier__max_depth": 4,
+                "classifier__n_estimators": 150
+            },
+            "mean_train_f1": 0.9707942499152467,
+            "mean_cv_f1": 0.9234475755945608,
+            "std_cv_f1": 0.004299348457695101,
+            "rank": 4,
+            "mean_fit_time_seconds": 1.6402878761291504
+        },
+        {
+            "experiment_id": 19,
+            "parameters": {
+                "classifier__learning_rate": 0.1,
+                "classifier__max_depth": 2,
+                "classifier__n_estimators": 50
+            },
+            "mean_train_f1": 0.9170025801583215,
+            "mean_cv_f1": 0.9024070109531565,
+            "std_cv_f1": 0.007580606075802422,
+            "rank": 16,
+            "mean_fit_time_seconds": 0.33406591415405273
+        },
+        {
+            "experiment_id": 20,
+            "parameters": {
+                "classifier__learning_rate": 0.1,
+                "classifier__max_depth": 2,
+                "classifier__n_estimators": 100
+            },
+            "mean_train_f1": 0.9377071300248158,
+            "mean_cv_f1": 0.9210602007430806,
+            "std_cv_f1": 0.006586698543663663,
+            "rank": 7,
+            "mean_fit_time_seconds": 0.6094575881958008
+        },
+        {
+            "experiment_id": 21,
+            "parameters": {
+                "classifier__learning_rate": 0.1,
+                "classifier__max_depth": 2,
+                "classifier__n_estimators": 150
+            },
+            "mean_train_f1": 0.9441638126345685,
+            "mean_cv_f1": 0.92401626257811,
+            "std_cv_f1": 0.005033588585046205,
+            "rank": 1,
+            "mean_fit_time_seconds": 0.9708545207977295
+        },
+        {
+            "experiment_id": 22,
+            "parameters": {
+                "classifier__learning_rate": 0.1,
+                "classifier__max_depth": 3,
+                "classifier__n_estimators": 50
+            },
+            "mean_train_f1": 0.9420665499409886,
+            "mean_cv_f1": 0.9148323426217401,
+            "std_cv_f1": 0.01039230518426273,
+            "rank": 13,
+            "mean_fit_time_seconds": 0.4687530994415283
+        },
+        {
+            "experiment_id": 23,
+            "parameters": {
+                "classifier__learning_rate": 0.1,
+                "classifier__max_depth": 3,
+                "classifier__n_estimators": 100
+            },
+            "mean_train_f1": 0.9585463263134798,
+            "mean_cv_f1": 0.9201825173634616,
+            "std_cv_f1": 0.0072468464394396075,
+            "rank": 8,
+            "mean_fit_time_seconds": 0.8892406463623047
+        },
+        {
+            "experiment_id": 24,
+            "parameters": {
+                "classifier__learning_rate": 0.1,
+                "classifier__max_depth": 3,
+                "classifier__n_estimators": 150
+            },
+            "mean_train_f1": 0.9666782682754841,
+            "mean_cv_f1": 0.9237117084865074,
+            "std_cv_f1": 0.006134035782026094,
+            "rank": 2,
+            "mean_fit_time_seconds": 1.3208227634429932
+        },
+        {
+            "experiment_id": 25,
+            "parameters": {
+                "classifier__learning_rate": 0.1,
+                "classifier__max_depth": 4,
+                "classifier__n_estimators": 50
+            },
+            "mean_train_f1": 0.9598647330745678,
+            "mean_cv_f1": 0.91778099233261,
+            "std_cv_f1": 0.005930257651226575,
+            "rank": 9,
+            "mean_fit_time_seconds": 0.6007935047149658
+        },
+        {
+            "experiment_id": 26,
+            "parameters": {
+                "classifier__learning_rate": 0.1,
+                "classifier__max_depth": 4,
+                "classifier__n_estimators": 100
+            },
+            "mean_train_f1": 0.9786277228865226,
+            "mean_cv_f1": 0.9236669232802186,
+            "std_cv_f1": 0.004904228136604583,
+            "rank": 3,
+            "mean_fit_time_seconds": 1.0911709785461425
+        },
+        {
+            "experiment_id": 27,
+            "parameters": {
+                "classifier__learning_rate": 0.1,
+                "classifier__max_depth": 4,
+                "classifier__n_estimators": 150
+            },
+            "mean_train_f1": 0.9914308334341635,
+            "mean_cv_f1": 0.9229254587246398,
+            "std_cv_f1": 0.005675689292990605,
+            "rank": 5,
+            "mean_fit_time_seconds": 1.4630194664001466
+        }
+    ]
+}
