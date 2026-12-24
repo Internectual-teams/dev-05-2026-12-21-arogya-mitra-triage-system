@@ -1,0 +1,35 @@
+model,feature,importance
+Gradient Boosting,numerical__heart_rate,0.5628644506223172
+Gradient Boosting,numerical__spo2,0.17263701091230277
+Gradient Boosting,numerical__age,0.13998052721461415
+Gradient Boosting,numerical__pain_level,0.12296280490516766
+Gradient Boosting,numerical__systolic_bp,0.0006632251210084833
+Gradient Boosting,numerical__diastolic_bp,0.0006230618837179539
+Gradient Boosting,numerical__respiratory_rate,0.00010969757307513154
+Gradient Boosting,numerical__temperature,7.978347847003737e-05
+Gradient Boosting,numerical__chronic_condition,7.943828932664373e-05
+Gradient Boosting,categorical__gender_Female,0.0
+Gradient Boosting,categorical__gender_Male,0.0
+Gradient Boosting,categorical__symptom_Abdominal Pain,0.0
+Gradient Boosting,categorical__symptom_Breathing Difficulty,0.0
+Gradient Boosting,categorical__symptom_Chest Pain,0.0
+Gradient Boosting,categorical__symptom_Cough,0.0
+Gradient Boosting,categorical__symptom_Fever,0.0
+Gradient Boosting,categorical__symptom_Headache,0.0
+Random Forest,numerical__heart_rate,0.41665475159559645
+Random Forest,numerical__spo2,0.13391179918095794
+Random Forest,numerical__age,0.1333641115880176
+Random Forest,numerical__pain_level,0.09927427853950013
+Random Forest,numerical__systolic_bp,0.04565277034975917
+Random Forest,numerical__diastolic_bp,0.04218834247393881
+Random Forest,numerical__temperature,0.04006335306584343
+Random Forest,numerical__respiratory_rate,0.036358956184344905
+Random Forest,numerical__chronic_condition,0.007402141379931526
+Random Forest,categorical__gender_Male,0.0062700539143420156
+Random Forest,categorical__symptom_Cough,0.00623885878012947
+Random Forest,categorical__gender_Female,0.00570854720304476
+Random Forest,categorical__symptom_Headache,0.005506928422428636
+Random Forest,categorical__symptom_Breathing Difficulty,0.005469124610009869
+Random Forest,categorical__symptom_Abdominal Pain,0.005341009935738618
+Random Forest,categorical__symptom_Chest Pain,0.005335971362011255
+Random Forest,categorical__symptom_Fever,0.005259001414405522
