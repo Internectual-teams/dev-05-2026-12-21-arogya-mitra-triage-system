@@ -1,0 +1,356 @@
+[
+  {
+    "session_id": "aeb04d1b",
+    "patient_description": "62yo male, chest pain, shortness of breath, BP 95/60, HR 122, SpO2 89%, RR 26, pain 9/10, hypertension.",
+    "started_at": "2026-12-25T03:39:02+00:00",
+    "completed_at": "2026-12-25T03:39:02+00:00",
+    "max_steps": 5,
+    "steps_taken": 3,
+    "stop_reason": "urgency_determined",
+    "model_features": {
+      "age": 62,
+      "temperature": 37.0,
+      "heart_rate": 122,
+      "systolic_bp": 95,
+      "diastolic_bp": 60,
+      "spo2": 89,
+      "respiratory_rate": 26,
+      "pain_level": 9,
+      "chronic_condition": 1,
+      "gender": "Male",
+      "symptom": "Chest Pain"
+    },
+    "model_output": {
+      "status": "OK",
+      "prediction": 1,
+      "urgency": "urgent",
+      "confidence": 0.9995,
+      "urgent_probability": 0.9995,
+      "requires_manual_review": true
+    },
+    "final_decision": {
+      "status": "FINALIZED",
+      "urgency_level": "CRITICAL",
+      "urgency_score": 0.9995,
+      "department": "Emergency Bay",
+      "recommendation": "Immediate review.",
+      "rationale": "model=urgent prob=0.9995 conf=0.9995.",
+      "model_status": "ok",
+      "requires_manual_review": true
+    },
+    "steps": [
+      {
+        "step": 1,
+        "timestamp": "2026-12-25T03:39:02+00:00",
+        "thought": "Screen red flags.",
+        "action": "assess_red_flags",
+        "action_input": {
+          "symptoms": "62yo male, chest pain, shortness of breath, BP 95/60, HR 122, SpO2 89%, RR 26, pain 9/10, hypertension."
+        },
+        "observation": {
+          "red_flags": [
+            "shortness of breath",
+            "chest pain"
+          ],
+          "risk": true
+        }
+      },
+      {
+        "step": 2,
+        "timestamp": "2026-12-25T03:39:02+00:00",
+        "thought": "Call model_engine.",
+        "action": "call_model_engine",
+        "action_input": {
+          "features": {
+            "age": 62,
+            "temperature": 37.0,
+            "heart_rate": 122,
+            "systolic_bp": 95,
+            "diastolic_bp": 60,
+            "spo2": 89,
+            "respiratory_rate": 26,
+            "pain_level": 9,
+            "chronic_condition": 1,
+            "gender": "Male",
+            "symptom": "Chest Pain"
+          }
+        },
+        "observation": {
+          "status": "OK",
+          "prediction": 1,
+          "urgency": "urgent",
+          "confidence": 0.9995,
+          "urgent_probability": 0.9995,
+          "requires_manual_review": true
+        }
+      },
+      {
+        "step": 3,
+        "timestamp": "2026-12-25T03:39:02+00:00",
+        "thought": "Finalize CRITICAL.",
+        "action": "finalize_triage",
+        "action_input": {
+          "urgency_level": "CRITICAL",
+          "urgency_score": 0.9995,
+          "department": "Emergency Bay",
+          "recommendation": "Immediate review.",
+          "rationale": "model=urgent prob=0.9995 conf=0.9995.",
+          "model_status": "ok",
+          "requires_manual_review": true
+        },
+        "observation": {
+          "status": "FINALIZED",
+          "urgency_level": "CRITICAL",
+          "urgency_score": 0.9995,
+          "department": "Emergency Bay",
+          "recommendation": "Immediate review.",
+          "rationale": "model=urgent prob=0.9995 conf=0.9995.",
+          "model_status": "ok",
+          "requires_manual_review": true
+        }
+      }
+    ]
+  },
+  {
+    "session_id": "214049d4",
+    "patient_description": "25yo male, sore throat, runny nose, no fever, no chest pain.",
+    "started_at": "2026-12-25T03:39:02+00:00",
+    "completed_at": "2026-12-25T03:39:02+00:00",
+    "max_steps": 5,
+    "steps_taken": 4,
+    "stop_reason": "urgency_determined",
+    "model_features": {
+      "age": 25,
+      "temperature": 37.0,
+      "heart_rate": 80,
+      "systolic_bp": 120,
+      "diastolic_bp": 80,
+      "spo2": 98,
+      "respiratory_rate": 16,
+      "pain_level": 2,
+      "chronic_condition": 0,
+      "gender": "Male",
+      "symptom": "Sore Throat"
+    },
+    "model_output": {
+      "status": "OK",
+      "prediction": 0,
+      "urgency": "non_urgent",
+      "confidence": 0.9701,
+      "urgent_probability": 0.0299,
+      "requires_manual_review": true
+    },
+    "final_decision": {
+      "status": "FINALIZED",
+      "urgency_level": "LOW",
+      "urgency_score": 0.0299,
+      "department": "Routine OPD",
+      "recommendation": "Standard queue.",
+      "rationale": "model=non_urgent prob=0.0299 conf=0.9701.",
+      "model_status": "ok",
+      "requires_manual_review": true
+    },
+    "steps": [
+      {
+        "step": 1,
+        "timestamp": "2026-12-25T03:39:02+00:00",
+        "thought": "Screen red flags.",
+        "action": "assess_red_flags",
+        "action_input": {
+          "symptoms": "25yo male, sore throat, runny nose, no fever, no chest pain."
+        },
+        "observation": {
+          "red_flags": [],
+          "risk": false
+        }
+      },
+      {
+        "step": 2,
+        "timestamp": "2026-12-25T03:39:02+00:00",
+        "thought": "Score severity.",
+        "action": "score_severity",
+        "action_input": {
+          "symptoms": "25yo male, sore throat, runny nose, no fever, no chest pain."
+        },
+        "observation": {
+          "matched": [
+            "sore throat",
+            "runny nose"
+          ],
+          "severity": 2
+        }
+      },
+      {
+        "step": 3,
+        "timestamp": "2026-12-25T03:39:02+00:00",
+        "thought": "Call model_engine.",
+        "action": "call_model_engine",
+        "action_input": {
+          "features": {
+            "age": 25,
+            "temperature": 37.0,
+            "heart_rate": 80,
+            "systolic_bp": 120,
+            "diastolic_bp": 80,
+            "spo2": 98,
+            "respiratory_rate": 16,
+            "pain_level": 2,
+            "chronic_condition": 0,
+            "gender": "Male",
+            "symptom": "Sore Throat"
+          }
+        },
+        "observation": {
+          "status": "OK",
+          "prediction": 0,
+          "urgency": "non_urgent",
+          "confidence": 0.9701,
+          "urgent_probability": 0.0299,
+          "requires_manual_review": true
+        }
+      },
+      {
+        "step": 4,
+        "timestamp": "2026-12-25T03:39:02+00:00",
+        "thought": "Finalize LOW.",
+        "action": "finalize_triage",
+        "action_input": {
+          "urgency_level": "LOW",
+          "urgency_score": 0.0299,
+          "department": "Routine OPD",
+          "recommendation": "Standard queue.",
+          "rationale": "model=non_urgent prob=0.0299 conf=0.9701.",
+          "model_status": "ok",
+          "requires_manual_review": true
+        },
+        "observation": {
+          "status": "FINALIZED",
+          "urgency_level": "LOW",
+          "urgency_score": 0.0299,
+          "department": "Routine OPD",
+          "recommendation": "Standard queue.",
+          "rationale": "model=non_urgent prob=0.0299 conf=0.9701.",
+          "model_status": "ok",
+          "requires_manual_review": true
+        }
+      }
+    ]
+  },
+  {
+    "session_id": "19e1df09",
+    "patient_description": "Abdominal pain and nausea.",
+    "started_at": "2026-12-25T03:39:02+00:00",
+    "completed_at": "2026-12-25T03:39:02+00:00",
+    "max_steps": 5,
+    "steps_taken": 4,
+    "stop_reason": "urgency_determined",
+    "model_features": {
+      "age": 40,
+      "temperature": 37.0,
+      "heart_rate": 80,
+      "systolic_bp": 120,
+      "diastolic_bp": 80,
+      "spo2": 98,
+      "respiratory_rate": 16,
+      "pain_level": 3,
+      "chronic_condition": 0,
+      "gender": "Unknown",
+      "symptom": "Abdominal Pain"
+    },
+    "model_output": {
+      "status": "ERROR",
+      "error": "Bad prediction/urgency"
+    },
+    "final_decision": {
+      "status": "FINALIZED",
+      "urgency_level": "MODERATE",
+      "urgency_score": 0.5,
+      "department": "Priority OPD",
+      "recommendation": "Within 1-2 hours.",
+      "rationale": "model_engine error (Bad prediction/urgency); fallback used.",
+      "model_status": "fallback",
+      "requires_manual_review": true
+    },
+    "steps": [
+      {
+        "step": 1,
+        "timestamp": "2026-12-25T03:39:02+00:00",
+        "thought": "Screen red flags.",
+        "action": "assess_red_flags",
+        "action_input": {
+          "symptoms": "Abdominal pain and nausea."
+        },
+        "observation": {
+          "red_flags": [],
+          "risk": false
+        }
+      },
+      {
+        "step": 2,
+        "timestamp": "2026-12-25T03:39:02+00:00",
+        "thought": "Score severity.",
+        "action": "score_severity",
+        "action_input": {
+          "symptoms": "Abdominal pain and nausea."
+        },
+        "observation": {
+          "matched": [
+            "abdominal pain",
+            "nausea"
+          ],
+          "severity": 3
+        }
+      },
+      {
+        "step": 3,
+        "timestamp": "2026-12-25T03:39:02+00:00",
+        "thought": "Call model_engine.",
+        "action": "call_model_engine",
+        "action_input": {
+          "features": {
+            "age": 40,
+            "temperature": 37.0,
+            "heart_rate": 80,
+            "systolic_bp": 120,
+            "diastolic_bp": 80,
+            "spo2": 98,
+            "respiratory_rate": 16,
+            "pain_level": 3,
+            "chronic_condition": 0,
+            "gender": "Unknown",
+            "symptom": "Abdominal Pain"
+          }
+        },
+        "observation": {
+          "status": "ERROR",
+          "error": "Bad prediction/urgency"
+        }
+      },
+      {
+        "step": 4,
+        "timestamp": "2026-12-25T03:39:02+00:00",
+        "thought": "Finalize MODERATE.",
+        "action": "finalize_triage",
+        "action_input": {
+          "urgency_level": "MODERATE",
+          "urgency_score": 0.5,
+          "department": "Priority OPD",
+          "recommendation": "Within 1-2 hours.",
+          "rationale": "model_engine error (Bad prediction/urgency); fallback used.",
+          "model_status": "fallback",
+          "requires_manual_review": true
+        },
+        "observation": {
+          "status": "FINALIZED",
+          "urgency_level": "MODERATE",
+          "urgency_score": 0.5,
+          "department": "Priority OPD",
+          "recommendation": "Within 1-2 hours.",
+          "rationale": "model_engine error (Bad prediction/urgency); fallback used.",
+          "model_status": "fallback",
+          "requires_manual_review": true
+        }
+      }
+    ]
+  }
+]
